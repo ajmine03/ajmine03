@@ -293,8 +293,10 @@ function cardChrome(width, height, theme, headerLeft, headerRight, isSample = fa
 async function getAvatarGrid() {
   try {
     const { data, info } = await sharp(AVATAR_PATH)
-      .resize(40, 40, { fit: 'cover', position: 'attention' })
+      .rotate()
+      .resize(40, 40, { fit: 'cover', position: 'center' })
       .grayscale()
+      .normalize()
       .raw()
       .toBuffer({ resolveWithObject: true });
     const grid = [];
@@ -340,15 +342,11 @@ async function renderHeader(config, themeName, avatarGrid, fontBufs) {
   for (let y = 0; y < 40; y++) {
     for (let x = 0; x < 40; x++) {
       const lum = avatarGrid[y][x];
-      // Map luminance to 0..6 shade index; flip between light and dark mode
-      let shadeIdx;
-      if (themeName === 'light') {
-        // Light mode: bright background -> 0 (empty), dark features -> 6 (deepest red)
-        shadeIdx = lum > 228 ? 0 : Math.min(6, Math.max(1, Math.floor(((255 - lum) / 255) * 6.9)));
-      } else {
-        // Dark mode: bright background -> 0 (empty), dark features -> brighter red shades
-        shadeIdx = lum > 228 ? 0 : Math.min(6, Math.max(1, Math.floor(((255 - lum) / 255) * 6.9)));
-      }
+      // Map luminance to 0..6 shade index; preserve natural light/shadow in both modes
+      const shadeIdx =
+        themeName === 'light'
+          ? Math.min(6, Math.max(0, Math.floor(((255 - lum) / 255) * 6.99)))
+          : Math.min(6, Math.max(0, Math.floor((lum / 255) * 6.99)));
       const fill = t.avatarShades[shadeIdx];
       const delay = ((x + y) * 0.015).toFixed(3);
       avatarRects.push(
@@ -422,7 +420,7 @@ async function renderHeader(config, themeName, avatarGrid, fontBufs) {
       ${nameRects.join('\n      ')}
       <text class="meta" x="${gX}" y="294" font-size="22" font-weight="700" fill="${t.text}">${escapeXml(role)}</text>
       <text class="meta" x="${gX}" y="330" font-size="15" fill="${t.secondary}">${escapeXml(location)}</text>
-      <rect x="${gX}" y="356" width="160" height="28" rx="7" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+      <rect x="${gX}" y="356" width="176" height="28" rx="7" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
       <rect x="${gX + 12}" y="365" width="10" height="10" rx="2" fill="${t.accentBright}"/>
       <text x="${gX + 30}" y="374" font-size="12" fill="${t.text}">git status: active</text>
     </g>
