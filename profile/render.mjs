@@ -283,8 +283,8 @@ function cardChrome(width, height, theme, headerLeft, headerRight, isSample = fa
   const rightX = isSample ? width - 144 : width - 24;
   return `
     <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="${theme.card}" stroke="${theme.border}" stroke-width="1"/>
-    <text x="24" y="31" font-size="14" font-weight="700" fill="${theme.text}">${escapeXml(headerLeft)}</text>
-    <text x="${rightX}" y="31" text-anchor="end" font-size="13" fill="${theme.secondary}">${escapeXml(headerRight)}</text>
+    <text x="24" y="31" font-size="18" font-weight="700" fill="${theme.text}">${escapeXml(headerLeft)}</text>
+    <text x="${rightX}" y="31" text-anchor="end" font-size="15" fill="${theme.secondary}">${escapeXml(headerRight)}</text>
     ${samplePill}
     <line x1="24" y1="46" x2="${width - 24}" y2="46" stroke="${theme.border}" stroke-width="1"/>
   `;
@@ -416,13 +416,13 @@ async function renderHeader(config, themeName, avatarGrid, fontBufs) {
     <rect x="20" y="22" width="376" height="376" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
     ${avatarRects.join('\n    ')}
     <g>
-      <text x="${gX}" y="36" font-size="14" fill="${t.secondary}">${escapeXml(handle)} · README.md</text>
+      <text x="${gX}" y="36" font-size="17" fill="${t.secondary}">${escapeXml(handle)} · README.md</text>
       ${nameRects.join('\n      ')}
       <text class="meta" x="${gX}" y="294" font-size="23" font-weight="700" fill="${t.text}">${escapeXml(role)}</text>
-      <text class="meta" x="${gX}" y="330" font-size="17" fill="${t.secondary}">${escapeXml(location)}</text>
-      <rect x="${gX}" y="356" width="204" height="30" rx="7" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+      <text class="meta" x="${gX}" y="330" font-size="20" fill="${t.secondary}">${escapeXml(location)}</text>
+      <rect x="${gX}" y="354" width="236" height="34" rx="8" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
       <rect x="${gX + 12}" y="366" width="10" height="10" rx="2" fill="${t.accentBright}"/>
-      <text x="${gX + 30}" y="376" font-size="14" fill="${t.text}">git status: active</text>
+      <text x="${gX + 30}" y="377" font-size="17" fill="${t.text}">git status: active</text>
     </g>
   `;
 
@@ -480,8 +480,8 @@ async function renderAbout(config, themeName, fontBufs) {
   const t = THEMES[themeName];
   const commits = config.about || [];
   const width = 1280;
-  const rowH = 48;
-  const startY = 80;
+  const rowH = 54;
+  const startY = 82;
   const height = startY + commits.length * rowH + 24;
   const lineEndY = startY + Math.max(0, commits.length - 1) * rowH;
   const lineLen = Math.max(10, lineEndY - startY);
@@ -491,14 +491,14 @@ async function renderAbout(config, themeName, fontBufs) {
     const hash = shortHash(item.message);
     const delay = (i * 0.25).toFixed(2);
     const headTag = i === 0 ? '(HEAD -> main) ' : '';
-    const msgX = i === 0 ? 298 : 162;
+    const msgX = i === 0 ? 342 : 172;
     return `
       <g class="commit" style="animation-delay:${delay}s">
-        <circle cx="48" cy="${y - 4}" r="6" fill="${i === 0 ? t.accentBright : t.card}" stroke="${t.accentBright}" stroke-width="2.5"/>
-        <text x="74" y="${y}" font-size="14" font-weight="700" fill="${t.accentBright}">${hash}</text>
-        ${i === 0 ? `<text x="162" y="${y}" font-size="14" font-weight="700" fill="${t.secondary}">(HEAD -&gt; main)</text>` : ''}
-        <text x="${msgX}" y="${y}" font-size="16" fill="${t.text}">${escapeXml(item.message)}</text>
-        <text x="${width - 28}" y="${y}" text-anchor="end" font-size="14" fill="${t.secondary}">${escapeXml(item.date)}</text>
+        <circle cx="48" cy="${y - 5}" r="6" fill="${i === 0 ? t.accentBright : t.card}" stroke="${t.accentBright}" stroke-width="2.5"/>
+        <text x="74" y="${y}" font-size="17" font-weight="700" fill="${t.accentBright}">${hash}</text>
+        ${i === 0 ? `<text x="172" y="${y}" font-size="17" font-weight="700" fill="${t.secondary}">(HEAD -&gt; main)</text>` : ''}
+        <text x="${msgX}" y="${y}" font-size="18" fill="${t.text}">${escapeXml(item.message)}</text>
+        <text x="${width - 28}" y="${y}" text-anchor="end" font-size="16" fill="${t.secondary}">${escapeXml(item.date)}</text>
       </g>
     `;
   });
@@ -560,7 +560,7 @@ async function renderStack(config, themeName, fontBufs) {
           <g transform="translate(${tileW / 2 - 16}, 20) scale(1.333)">
             <path d="${iconPath}" fill="${t.text}"/>
           </g>
-          <text x="${tileW / 2}" y="82" text-anchor="middle" font-size="14" font-weight="700" fill="${t.text}">${escapeXml(tool)}</text>
+          <text x="${tileW / 2}" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="${t.text}">${escapeXml(tool)}</text>
         </g>
       </g>
     `;
@@ -633,8 +633,8 @@ async function renderStats(data, themeName, fontBufs) {
     return `
       <g>
         ${blocks.join('\n        ')}
-        <text class="num" x="${cx}" y="${topY}" text-anchor="middle" font-size="16" font-weight="700" fill="${t.text}" style="animation-delay:${(i * 0.14 + count * 0.05).toFixed(2)}s">${it.value}</text>
-        <text x="${cx}" y="314" text-anchor="middle" font-size="14" fill="${t.secondary}">${it.label}</text>
+        <text class="num" x="${cx}" y="${topY}" text-anchor="middle" font-size="20" font-weight="700" fill="${t.text}" style="animation-delay:${(i * 0.14 + count * 0.05).toFixed(2)}s">${it.value}</text>
+        <text x="${cx}" y="316" text-anchor="middle" font-size="17" fill="${t.secondary}">${it.label}</text>
       </g>
     `;
   });
@@ -717,8 +717,8 @@ async function renderLanguages(data, themeName, fontBufs) {
     return `
       <g class="leg" style="animation-delay:${(i * 0.12).toFixed(2)}s">
         <rect x="${legendX}" y="${y - 12}" width="14" height="14" rx="3" fill="${color}"/>
-        <text x="${legendX + 24}" y="${y}" font-size="16" font-weight="700" fill="${t.text}">${escapeXml(l.name)}</text>
-        <text x="${width - 32}" y="${y}" text-anchor="end" font-size="15" fill="${t.secondary}">${l.percent}%</text>
+        <text x="${legendX + 24}" y="${y}" font-size="20" font-weight="700" fill="${t.text}">${escapeXml(l.name)}</text>
+        <text x="${width - 32}" y="${y}" text-anchor="end" font-size="18" fill="${t.secondary}">${l.percent}%</text>
       </g>
     `;
   });
@@ -822,9 +822,9 @@ async function renderStreak(data, themeName, fontBufs) {
     const y = 84 + i * 58;
     return `
       <g transform="translate(${panelX}, ${y})">
-        <text x="0" y="0" font-size="13" fill="${t.secondary}">${escapeXml(b.label)}</text>
-        <text x="0" y="23" font-size="22" font-weight="700" fill="${i === 2 ? t.accentBright : t.text}">${escapeXml(b.val)}</text>
-        <text x="160" y="22" font-size="13" fill="${t.secondary}">${escapeXml(b.sub)}</text>
+        <text x="0" y="0" font-size="16" fill="${t.secondary}">${escapeXml(b.label)}</text>
+        <text x="0" y="27" font-size="26" font-weight="700" fill="${i === 2 ? t.accentBright : t.text}">${escapeXml(b.val)}</text>
+        <text x="175" y="25" font-size="15" fill="${t.secondary}">${escapeXml(b.sub)}</text>
       </g>
     `;
   });
@@ -874,8 +874,8 @@ async function renderProjectsHeading(themeName, fontBufs) {
   const body = `
     <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${t.card}" stroke="${t.border}" stroke-width="1"/>
     <rect x="20" y="21" width="12" height="12" rx="3" fill="${t.accentBright}"/>
-    <text x="42" y="32" font-size="15" font-weight="700" fill="${t.text}">projects</text>
-    <text x="${width - 24}" y="32" text-anchor="end" font-size="13" fill="${t.secondary}">click any card to open repo</text>
+    <text x="42" y="33" font-size="18" font-weight="700" fill="${t.text}">projects</text>
+    <text x="${width - 24}" y="33" text-anchor="end" font-size="15" fill="${t.secondary}">click any card to open repo</text>
   `;
   return wrapSvg({
     width,
@@ -892,17 +892,17 @@ async function renderProjectCard(project, idx, themeName, fontBufs) {
   const t = THEMES[themeName];
   const width = 630;
   const height = 196;
-  const descLines = wrapText(project.description || '', 54, 2);
+  const descLines = wrapText(project.description || '', 48, 2);
   const tags = (project.tags || []).slice(0, 3);
   const delay = (idx * 0.12).toFixed(2);
 
   let tagX = 24;
   const tagNodes = tags.map((tag) => {
-    const w = tag.length * 8 + 24;
+    const w = Math.round(tag.length * 9.5 + 26);
     const node = `
-      <g transform="translate(${tagX}, 148)">
-        <rect width="${w}" height="26" rx="6" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
-        <text x="${w / 2}" y="17" text-anchor="middle" font-size="12" fill="${t.secondary}">#${escapeXml(tag)}</text>
+      <g transform="translate(${tagX}, 146)">
+        <rect width="${w}" height="30" rx="7" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+        <text x="${w / 2}" y="20" text-anchor="middle" font-size="14" fill="${t.secondary}">#${escapeXml(tag)}</text>
       </g>
     `;
     tagX += w + 8;
@@ -912,14 +912,14 @@ async function renderProjectCard(project, idx, themeName, fontBufs) {
   const body = `
     <g class="proj" style="animation-delay:${delay}s">
       <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="${t.card}" stroke="${t.border}" stroke-width="1"/>
-      <rect x="24" y="24" width="12" height="12" rx="3" fill="${t.accentBright}"/>
-      <text x="46" y="36" font-size="19" font-weight="700" fill="${t.text}">${escapeXml(project.name)}</text>
-      <circle cx="${width - 104}" cy="30" r="5" fill="${t.accentBright}"/>
-      <text x="${width - 92}" y="35" font-size="14" fill="${t.secondary}">${escapeXml(project.language || 'Code')}</text>
-      <text x="24" y="76" font-size="15" fill="${t.secondary}">${escapeXml(descLines[0] || '')}</text>
-      ${descLines[1] ? `<text x="24" y="100" font-size="15" fill="${t.secondary}">${escapeXml(descLines[1])}</text>` : ''}
+      <rect x="24" y="23" width="13" height="13" rx="3" fill="${t.accentBright}"/>
+      <text x="46" y="37" font-size="23" font-weight="700" fill="${t.text}">${escapeXml(project.name)}</text>
+      <circle cx="${width - 116}" cy="30" r="5" fill="${t.accentBright}"/>
+      <text x="${width - 102}" y="36" font-size="17" fill="${t.secondary}">${escapeXml(project.language || 'Code')}</text>
+      <text x="24" y="78" font-size="18" fill="${t.secondary}">${escapeXml(descLines[0] || '')}</text>
+      ${descLines[1] ? `<text x="24" y="104" font-size="18" fill="${t.secondary}">${escapeXml(descLines[1])}</text>` : ''}
       ${tagNodes.join('\n      ')}
-      <text x="${width - 24}" y="165" text-anchor="end" font-size="14" font-weight="700" fill="${t.accentBright}">repo -&gt;</text>
+      <text x="${width - 24}" y="167" text-anchor="end" font-size="17" font-weight="700" fill="${t.accentBright}">repo -&gt;</text>
     </g>
   `;
 
@@ -959,8 +959,8 @@ async function renderLinkCard(link, idx, themeName, fontBufs) {
       <g transform="translate(24, 25)">
         <path d="${iconPath}" fill="${t.accentBright}"/>
       </g>
-      <text x="72" y="34" font-size="16" font-weight="700" fill="${t.text}">${escapeXml(link.label)}</text>
-      <text x="72" y="54" font-size="13" fill="${t.secondary}">open -&gt;</text>
+      <text x="72" y="34" font-size="20" font-weight="700" fill="${t.text}">${escapeXml(link.label)}</text>
+      <text x="72" y="56" font-size="16" fill="${t.secondary}">open -&gt;</text>
     </g>
   `;
 
@@ -990,8 +990,8 @@ async function renderFooter(themeName, fontBufs) {
   const t = THEMES[themeName];
   const width = 1280;
   const height = 84;
-  const barCount = 34;
-  const startX = 240;
+  const barCount = 35;
+  const startX = 290;
   const barSquares = [];
   for (let i = 0; i < barCount; i++) {
     const x = startX + i * 20;
@@ -1004,9 +1004,9 @@ async function renderFooter(themeName, fontBufs) {
 
   const body = `
     <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="${t.card}" stroke="${t.border}" stroke-width="1"/>
-    <text x="24" y="46" font-size="16" font-weight="700" fill="${t.text}">$ git push origin main</text>
+    <text x="24" y="47" font-size="19" font-weight="700" fill="${t.text}">$ git push origin main</text>
     ${barSquares.join('\n    ')}
-    <text class="done-txt" x="${width - 24}" y="46" text-anchor="end" font-size="15" font-weight="700" fill="${t.accentBright}">Everything up-to-date</text>
+    <text class="done-txt" x="${width - 24}" y="47" text-anchor="end" font-size="18" font-weight="700" fill="${t.accentBright}">Everything up-to-date</text>
   `;
 
   const css = `

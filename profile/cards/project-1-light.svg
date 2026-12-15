@@ -38,31 +38,31 @@
   
     <g class="proj" style="animation-delay:0.00s">
       <rect x="0.5" y="0.5" width="629" height="195" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
-      <rect x="24" y="24" width="12" height="12" rx="3" fill="#9A0B10"/>
-      <text x="46" y="36" font-size="19" font-weight="700" fill="#1E0B0C">zenshot</text>
-      <circle cx="526" cy="30" r="5" fill="#9A0B10"/>
-      <text x="538" y="35" font-size="14" fill="#7A5E5A">Rust</text>
-      <text x="24" y="76" font-size="15" fill="#7A5E5A">Ultra-fast, featherlight screen capture utility with</text>
-      <text x="24" y="100" font-size="15" fill="#7A5E5A">zero…</text>
+      <rect x="24" y="23" width="13" height="13" rx="3" fill="#9A0B10"/>
+      <text x="46" y="37" font-size="23" font-weight="700" fill="#1E0B0C">zenshot</text>
+      <circle cx="514" cy="30" r="5" fill="#9A0B10"/>
+      <text x="528" y="36" font-size="17" fill="#7A5E5A">Rust</text>
+      <text x="24" y="78" font-size="18" fill="#7A5E5A">Ultra-fast, featherlight screen capture utility</text>
+      <text x="24" y="104" font-size="18" fill="#7A5E5A">with…</text>
       
-      <g transform="translate(24, 148)">
-        <rect width="56" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="28" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#rust</text>
+      <g transform="translate(24, 146)">
+        <rect width="64" height="30" rx="7" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="32" y="20" text-anchor="middle" font-size="14" fill="#7A5E5A">#rust</text>
       </g>
     
       
-      <g transform="translate(88, 148)">
-        <rect width="80" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="40" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#desktop</text>
+      <g transform="translate(96, 146)">
+        <rect width="93" height="30" rx="7" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="46.5" y="20" text-anchor="middle" font-size="14" fill="#7A5E5A">#desktop</text>
       </g>
     
       
-      <g transform="translate(176, 148)">
-        <rect width="80" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="40" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#capture</text>
+      <g transform="translate(197, 146)">
+        <rect width="93" height="30" rx="7" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="46.5" y="20" text-anchor="middle" font-size="14" fill="#7A5E5A">#capture</text>
       </g>
     
-      <text x="606" y="165" text-anchor="end" font-size="14" font-weight="700" fill="#9A0B10">repo -&gt;</text>
+      <text x="606" y="167" text-anchor="end" font-size="17" font-weight="700" fill="#9A0B10">repo -&gt;</text>
     </g>
   
 </svg>

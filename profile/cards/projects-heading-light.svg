@@ -29,7 +29,7 @@
   
     <rect x="0.5" y="0.5" width="1279" height="53" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
     <rect x="20" y="21" width="12" height="12" rx="3" fill="#9A0B10"/>
-    <text x="42" y="32" font-size="15" font-weight="700" fill="#1E0B0C">projects</text>
-    <text x="1256" y="32" text-anchor="end" font-size="13" fill="#7A5E5A">click any card to open repo</text>
+    <text x="42" y="33" font-size="18" font-weight="700" fill="#1E0B0C">projects</text>
+    <text x="1256" y="33" text-anchor="end" font-size="15" fill="#7A5E5A">click any card to open repo</text>
   
 </svg>
