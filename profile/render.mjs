@@ -554,12 +554,14 @@ async function renderStack(config, themeName, fontBufs) {
     const iconPath = getSimpleIconPath(tool);
     const delay = (idx * 0.08).toFixed(2);
     return `
-      <g class="tile" transform="translate(${x}, ${y})" style="animation-delay:${delay}s">
-        <rect width="${tileW}" height="${tileH}" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
-        <g transform="translate(${tileW / 2 - 16}, 20) scale(1.333)">
-          <path d="${iconPath}" fill="${t.text}"/>
+      <g transform="translate(${x}, ${y})">
+        <g class="tile" style="animation-delay:${delay}s">
+          <rect width="${tileW}" height="${tileH}" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+          <g transform="translate(${tileW / 2 - 16}, 20) scale(1.333)">
+            <path d="${iconPath}" fill="${t.text}"/>
+          </g>
+          <text x="${tileW / 2}" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="${t.text}">${escapeXml(tool)}</text>
         </g>
-        <text x="${tileW / 2}" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="${t.text}">${escapeXml(tool)}</text>
       </g>
     `;
   });
