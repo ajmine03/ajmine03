@@ -1,24 +1,24 @@
 {
   "username": "ajmine03",
   "headerName": "AJMINE",
-  "role": "Systems, Security & Full-Stack Developer",
-  "location": "Dhaka, Bangladesh",
+  "role": "CSE Student | Cybersecurity & AI Enthusiast | Problem Solver",
+  "location": "Bogra District, Rajshahi, Bangladesh",
   "about": [
     {
-      "message": "shipping zenshot — fast Rust screenshot tool",
-      "date": "today"
+      "message": "finalist @ AI Builders Congress 2026 (Team HydraX / ChronicAI)",
+      "date": "recent"
     },
     {
-      "message": "building TackleCast & low-latency desktop apps",
-      "date": "this week"
+      "message": "member @ Cyber Security Centre, DIU · TryHackMe CS 101 & CTFs",
+      "date": "2026"
     },
     {
-      "message": "published CyberSecurityWriteUPs & Nmap_AdvancedUI",
-      "date": "last month"
+      "message": "built LINA (local Linux AI) & CP Automation VS Code extension",
+      "date": "2026"
     },
     {
-      "message": "init: C, C++, Python, Rust & cybersecurity",
-      "date": "2024"
+      "message": "init: BSc in CSE @ DIU (2025–2029) · Security, AI & Systems",
+      "date": "2025"
     }
   ],
   "stack": [
