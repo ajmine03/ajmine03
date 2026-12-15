@@ -1,0 +1,27 @@
+{
+  "name": "ajmine03",
+  "version": "1.0.0",
+  "description": "<h1 data-importer=\"text\" align=\"center\">Hey It's Ajmine </h1>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajmine03/ajmine03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ajmine03/ajmine03/issues"
+  },
+  "homepage": "https://github.com/ajmine03/ajmine03#readme",
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

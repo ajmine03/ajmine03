@@ -1,0 +1,89 @@
+{
+  "username": "ajmine03",
+  "headerName": "AJMINE",
+  "role": "Systems, Security & Full-Stack Developer",
+  "location": "Dhaka, Bangladesh",
+  "about": [
+    {
+      "message": "shipping zenshot — fast Rust screenshot tool",
+      "date": "today"
+    },
+    {
+      "message": "building TackleCast & low-latency desktop apps",
+      "date": "this week"
+    },
+    {
+      "message": "published CyberSecurityWriteUPs & Nmap_AdvancedUI",
+      "date": "last month"
+    },
+    {
+      "message": "init: C, C++, Python, Rust & cybersecurity",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "C",
+    "C++",
+    "Java",
+    "JavaScript",
+    "Python",
+    "Rust",
+    "TypeScript",
+    "Git",
+    "Linux",
+    "React",
+    "Arduino"
+  ],
+  "projects": [
+    {
+      "name": "zenshot",
+      "url": "https://github.com/ajmine03/zenshot",
+      "description": "Ultra-fast, featherlight screen capture utility with zero disk I/O and rich annotations.",
+      "language": "Rust",
+      "tags": ["rust", "desktop", "capture"]
+    },
+    {
+      "name": "TackleCast",
+      "url": "https://github.com/ajmine03/TackleCast",
+      "description": "Lightweight, low-latency capture card viewer for Windows, GPU-accelerated via mpv.",
+      "language": "Rust",
+      "tags": ["rust", "mpv", "gpu"]
+    },
+    {
+      "name": "CyberSecurityWriteUPs",
+      "url": "https://github.com/ajmine03/CyberSecurityWriteUPs",
+      "description": "CTF walkthroughs, security notes, and TryHackMe / lab writeups.",
+      "language": "Python",
+      "tags": ["security", "ctf", "writeups"]
+    },
+    {
+      "name": "Nmap_AdvancedUI",
+      "url": "https://github.com/ajmine03/Nmap_AdvancedUI",
+      "description": "Advanced UI wrapper for Nmap network scanning and reconnaissance.",
+      "language": "C",
+      "tags": ["c", "nmap", "network"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/ajmine03"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/ajmin3/"
+    },
+    {
+      "label": "TryHackMe",
+      "icon": "tryhackme",
+      "url": "https://tryhackme.com/p/ajmin3"
+    },
+    {
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "https://leetcode.com/u/ajmine_/"
+    }
+  ]
+}
