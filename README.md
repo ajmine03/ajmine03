@@ -13,9 +13,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg?v=2" />
-  <img alt="Tech stack" src="profile/cards/stack-dark.svg?v=2" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+  <img alt="Tech stack" src="profile/cards/stack-dark.svg" width="100%" />
 </picture>
 
 <p>

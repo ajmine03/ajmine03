@@ -42,8 +42,8 @@
       <g transform="translate(24, 25)">
         <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6zm4 3 3 3-3 3m5 0h3" fill="#FF5A5E"/>
       </g>
-      <text x="72" y="34" font-size="14" font-weight="700" fill="#FBF3EC">LinkedIn</text>
-      <text x="72" y="52" font-size="11" fill="#A98F8B">open -&gt;</text>
+      <text x="72" y="34" font-size="16" font-weight="700" fill="#FBF3EC">LinkedIn</text>
+      <text x="72" y="54" font-size="13" fill="#A98F8B">open -&gt;</text>
     </g>
   
 </svg>

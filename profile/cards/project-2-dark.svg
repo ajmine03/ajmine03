@@ -39,30 +39,30 @@
     <g class="proj" style="animation-delay:0.12s">
       <rect x="0.5" y="0.5" width="629" height="195" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
       <rect x="24" y="24" width="12" height="12" rx="3" fill="#FF5A5E"/>
-      <text x="46" y="35" font-size="17" font-weight="700" fill="#FBF3EC">TackleCast</text>
-      <circle cx="534" cy="30" r="5" fill="#FF5A5E"/>
-      <text x="546" y="34" font-size="12" fill="#A98F8B">Rust</text>
-      <text x="24" y="76" font-size="13" fill="#A98F8B">Lightweight, low-latency capture card viewer for</text>
-      <text x="24" y="98" font-size="13" fill="#A98F8B">Windows,…</text>
+      <text x="46" y="36" font-size="19" font-weight="700" fill="#FBF3EC">TackleCast</text>
+      <circle cx="526" cy="30" r="5" fill="#FF5A5E"/>
+      <text x="538" y="35" font-size="14" fill="#A98F8B">Rust</text>
+      <text x="24" y="76" font-size="15" fill="#A98F8B">Lightweight, low-latency capture card viewer for</text>
+      <text x="24" y="100" font-size="15" fill="#A98F8B">Windows,…</text>
       
       <g transform="translate(24, 148)">
-        <rect width="52" height="24" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="26" y="16" text-anchor="middle" font-size="11" fill="#A98F8B">#rust</text>
+        <rect width="56" height="26" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="28" y="17" text-anchor="middle" font-size="12" fill="#A98F8B">#rust</text>
       </g>
     
       
-      <g transform="translate(84, 148)">
-        <rect width="44" height="24" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="22" y="16" text-anchor="middle" font-size="11" fill="#A98F8B">#mpv</text>
+      <g transform="translate(88, 148)">
+        <rect width="48" height="26" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="24" y="17" text-anchor="middle" font-size="12" fill="#A98F8B">#mpv</text>
       </g>
     
       
-      <g transform="translate(136, 148)">
-        <rect width="44" height="24" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="22" y="16" text-anchor="middle" font-size="11" fill="#A98F8B">#gpu</text>
+      <g transform="translate(144, 148)">
+        <rect width="48" height="26" rx="6" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="24" y="17" text-anchor="middle" font-size="12" fill="#A98F8B">#gpu</text>
       </g>
     
-      <text x="606" y="164" text-anchor="end" font-size="12" font-weight="700" fill="#FF5A5E">repo -&gt;</text>
+      <text x="606" y="165" text-anchor="end" font-size="14" font-weight="700" fill="#FF5A5E">repo -&gt;</text>
     </g>
   
 </svg>

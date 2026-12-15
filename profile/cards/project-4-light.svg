@@ -39,30 +39,30 @@
     <g class="proj" style="animation-delay:0.36s">
       <rect x="0.5" y="0.5" width="629" height="195" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
       <rect x="24" y="24" width="12" height="12" rx="3" fill="#9A0B10"/>
-      <text x="46" y="35" font-size="17" font-weight="700" fill="#1E0B0C">Nmap_AdvancedUI</text>
-      <circle cx="534" cy="30" r="5" fill="#9A0B10"/>
-      <text x="546" y="34" font-size="12" fill="#7A5E5A">C</text>
-      <text x="24" y="76" font-size="13" fill="#7A5E5A">Advanced UI wrapper for Nmap network scanning and</text>
-      <text x="24" y="98" font-size="13" fill="#7A5E5A">reconnaissance.</text>
+      <text x="46" y="36" font-size="19" font-weight="700" fill="#1E0B0C">Nmap_AdvancedUI</text>
+      <circle cx="526" cy="30" r="5" fill="#9A0B10"/>
+      <text x="538" y="35" font-size="14" fill="#7A5E5A">C</text>
+      <text x="24" y="76" font-size="15" fill="#7A5E5A">Advanced UI wrapper for Nmap network scanning and</text>
+      <text x="24" y="100" font-size="15" fill="#7A5E5A">reconnaissance.</text>
       
       <g transform="translate(24, 148)">
-        <rect width="28" height="24" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="14" y="16" text-anchor="middle" font-size="11" fill="#7A5E5A">#c</text>
+        <rect width="32" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="16" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#c</text>
       </g>
     
       
-      <g transform="translate(60, 148)">
-        <rect width="52" height="24" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="26" y="16" text-anchor="middle" font-size="11" fill="#7A5E5A">#nmap</text>
+      <g transform="translate(64, 148)">
+        <rect width="56" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="28" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#nmap</text>
       </g>
     
       
-      <g transform="translate(120, 148)">
-        <rect width="76" height="24" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="38" y="16" text-anchor="middle" font-size="11" fill="#7A5E5A">#network</text>
+      <g transform="translate(128, 148)">
+        <rect width="80" height="26" rx="6" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="40" y="17" text-anchor="middle" font-size="12" fill="#7A5E5A">#network</text>
       </g>
     
-      <text x="606" y="164" text-anchor="end" font-size="12" font-weight="700" fill="#9A0B10">repo -&gt;</text>
+      <text x="606" y="165" text-anchor="end" font-size="14" font-weight="700" fill="#9A0B10">repo -&gt;</text>
     </g>
   
 </svg>
