@@ -87,7 +87,7 @@
     <rect class="sq" x="108" y="146" width="20" height="20" rx="3" fill="#9A0B10" style="animation-delay:0.495s"/>
     <rect class="sq" x="132" y="146" width="20" height="20" rx="3" fill="#9A0B10" style="animation-delay:0.510s"/>
     <rect class="sq" x="156" y="146" width="20" height="20" rx="3" fill="#9A0B10" style="animation-delay:0.525s"/>
-    <rect class="sq" x="180" y="146" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.540s"/>
+    <rect class="sq" x="180" y="146" width="20" height="20" rx="3" fill="#9A0B10" style="animation-delay:0.540s"/>
     <rect class="sq" x="204" y="146" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.555s"/>
     <rect class="sq" x="228" y="146" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.570s"/>
     <rect class="sq" x="252" y="146" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.585s"/>
@@ -112,7 +112,7 @@
     <rect class="sq" x="228" y="194" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.870s"/>
     <rect class="sq" x="252" y="194" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.885s"/>
     <rect class="sq" x="36" y="218" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.900s"/>
-    <rect class="sq" x="60" y="218" width="20" height="20" rx="3" fill="#F08A80" style="animation-delay:0.915s"/>
+    <rect class="sq" x="60" y="218" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.915s"/>
     <rect class="sq" x="84" y="218" width="20" height="20" rx="3" fill="#F08A80" style="animation-delay:0.930s"/>
     <rect class="sq" x="108" y="218" width="20" height="20" rx="3" fill="#F08A80" style="animation-delay:0.945s"/>
     <rect class="sq" x="132" y="218" width="20" height="20" rx="3" fill="#F08A80" style="animation-delay:0.960s"/>
@@ -155,35 +155,35 @@
       <g class="leg" style="animation-delay:0.00s">
         <rect x="310" y="84" width="14" height="14" rx="3" fill="#9A0B10"/>
         <text x="334" y="96" font-size="20" font-weight="700" fill="#1E0B0C">C</text>
-        <text x="598" y="96" text-anchor="end" font-size="18" fill="#7A5E5A">35.5%</text>
+        <text x="598" y="96" text-anchor="end" font-size="18" fill="#7A5E5A">36.5%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.12s">
         <rect x="310" y="126" width="14" height="14" rx="3" fill="#E1141A"/>
         <text x="334" y="138" font-size="20" font-weight="700" fill="#1E0B0C">Lua</text>
-        <text x="598" y="138" text-anchor="end" font-size="18" fill="#7A5E5A">25.3%</text>
+        <text x="598" y="138" text-anchor="end" font-size="18" fill="#7A5E5A">24.9%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.24s">
         <rect x="310" y="168" width="14" height="14" rx="3" fill="#F08A80"/>
         <text x="334" y="180" font-size="20" font-weight="700" fill="#1E0B0C">C++</text>
-        <text x="598" y="180" text-anchor="end" font-size="18" fill="#7A5E5A">19.6%</text>
+        <text x="598" y="180" text-anchor="end" font-size="18" fill="#7A5E5A">19.3%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.36s">
         <rect x="310" y="210" width="14" height="14" rx="3" fill="#F7C6BF"/>
         <text x="334" y="222" font-size="20" font-weight="700" fill="#1E0B0C">Python</text>
-        <text x="598" y="222" text-anchor="end" font-size="18" fill="#7A5E5A">6.1%</text>
+        <text x="598" y="222" text-anchor="end" font-size="18" fill="#7A5E5A">6%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.48s">
         <rect x="310" y="252" width="14" height="14" rx="3" fill="#F7C6BF"/>
         <text x="334" y="264" font-size="20" font-weight="700" fill="#1E0B0C">Shell</text>
-        <text x="598" y="264" text-anchor="end" font-size="18" fill="#7A5E5A">5.3%</text>
+        <text x="598" y="264" text-anchor="end" font-size="18" fill="#7A5E5A">5.2%</text>
       </g>
     
   
