@@ -43,7 +43,7 @@
       <circle cx="514" cy="30" r="5" fill="#9A0B10"/>
       <text x="528" y="36" font-size="17" fill="#7A5E5A">Python</text>
       <text x="24" y="78" font-size="18" fill="#7A5E5A">Local-first terminal AI security testing agent &amp;</text>
-      <text x="24" y="104" font-size="18" fill="#7A5E5A">Linux…</text>
+      <text x="24" y="104" font-size="18" fill="#7A5E5A">Linux assistant powered by Ollama.</text>
       
       <g transform="translate(24, 146)">
         <rect width="83" height="30" rx="7" fill="#F5E9E0" stroke="#EAD3CC" stroke-width="1"/>

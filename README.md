@@ -49,22 +49,34 @@
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
   <img alt="LINA — Local-first terminal AI security testing agent &amp; Linux assistant powered by Ollama." src="profile/cards/project-1-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ajmine03/CyberSecurityWriteUPs"><picture>
+<a href="https://github.com/Naim-006/ChronicAi"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="CyberSecurityWriteUPs — CTF, HTB CPTS &amp; TryHackMe write-ups plus offensive-security cheatsheets, live docs site." src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="ChronicAI — AI healthcare app with doctor &amp; patient portals (Team HydraX, AI Builders Congress finalist)." src="profile/cards/project-2-dark.svg" width="49%" />
+</picture></a>
+</p>
+<p>
+<a href="https://github.com/ajmine03/CyberSecurityWriteUPs"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+  <img alt="CyberSecurityWriteUPs — CTF, HTB CPTS &amp; TryHackMe write-ups plus offensive-security cheatsheets &amp; live docs site." src="profile/cards/project-3-dark.svg" width="49%" />
+</picture></a>
+<a href="https://github.com/Naim-006/GetMediBD"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
+  <img alt="GetMediBD — Multi-vendor online pharmacy app with customer, pharmacy, rider &amp; admin portals, plus OCR." src="profile/cards/project-4-dark.svg" width="49%" />
 </picture></a>
 </p>
 <p>
 <a href="https://github.com/ajmine03/LEDGER-ZERO"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="LEDGER-ZERO — Agentic AI financial operating system for small businesses with deterministic TS engine." src="profile/cards/project-3-dark.svg" width="49%" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-5-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-5-light.svg" />
+  <img alt="LEDGER-ZERO — Agentic AI financial operating system for small businesses with deterministic TS engine." src="profile/cards/project-5-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ajmine03/Nmap_AdvancedUI"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="Nmap_AdvancedUI — Modern interactive Terminal User Interface (TUI) wrapper for Nmap network scanning." src="profile/cards/project-4-dark.svg" width="49%" />
+<a href="https://github.com/SaltedByte/TackleCast"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-6-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-6-light.svg" />
+  <img alt="TackleCast — Merged PR: Linux support (V4L2 + PipeWire/ALSA) for this open-source capture card viewer." src="profile/cards/project-6-dark.svg" width="49%" />
 </picture></a>
 </p>
 
