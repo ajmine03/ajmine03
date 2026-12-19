@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="196" viewBox="0 0 630 196" role="img" aria-label="Project: TackleCast">
-  <title>Project: TackleCast</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="196" viewBox="0 0 630 196" role="img" aria-label="Project: LEDGER-ZERO">
+  <title>Project: LEDGER-ZERO</title>
   <style>
     
     @font-face {
@@ -39,27 +39,27 @@
     <g class="proj" style="animation-delay:0.12s">
       <rect x="0.5" y="0.5" width="629" height="195" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
       <rect x="24" y="23" width="13" height="13" rx="3" fill="#FF5A5E"/>
-      <text x="46" y="37" font-size="23" font-weight="700" fill="#FBF3EC">TackleCast</text>
+      <text x="46" y="37" font-size="23" font-weight="700" fill="#FBF3EC">LEDGER-ZERO</text>
       <circle cx="514" cy="30" r="5" fill="#FF5A5E"/>
-      <text x="528" y="36" font-size="17" fill="#A98F8B">Rust</text>
-      <text x="24" y="78" font-size="18" fill="#A98F8B">Lightweight, low-latency capture card viewer for</text>
-      <text x="24" y="104" font-size="18" fill="#A98F8B">Windows,…</text>
+      <text x="528" y="36" font-size="17" fill="#A98F8B">TypeScript</text>
+      <text x="24" y="78" font-size="18" fill="#A98F8B">Agentic AI financial operating system for small</text>
+      <text x="24" y="104" font-size="18" fill="#A98F8B">businesses…</text>
       
       <g transform="translate(24, 146)">
-        <rect width="64" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="32" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#rust</text>
+        <rect width="121" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="60.5" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#typescript</text>
       </g>
     
       
-      <g transform="translate(96, 146)">
-        <rect width="55" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="27.5" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#mpv</text>
+      <g transform="translate(153, 146)">
+        <rect width="102" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="51" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#ai-agent</text>
       </g>
     
       
-      <g transform="translate(159, 146)">
-        <rect width="55" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="27.5" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#gpu</text>
+      <g transform="translate(263, 146)">
+        <rect width="93" height="30" rx="7" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="46.5" y="20" text-anchor="middle" font-size="14" fill="#A98F8B">#fintech</text>
       </g>
     
       <text x="606" y="167" text-anchor="end" font-size="17" font-weight="700" fill="#FF5A5E">repo -&gt;</text>

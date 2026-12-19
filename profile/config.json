@@ -36,30 +36,30 @@
   ],
   "projects": [
     {
-      "name": "zenshot",
-      "url": "https://github.com/ajmine03/zenshot",
-      "description": "Ultra-fast, featherlight screen capture utility with zero disk I/O and rich annotations.",
-      "language": "Rust",
-      "tags": ["rust", "desktop", "capture"]
-    },
-    {
-      "name": "TackleCast",
-      "url": "https://github.com/ajmine03/TackleCast",
-      "description": "Lightweight, low-latency capture card viewer for Windows, GPU-accelerated via mpv.",
-      "language": "Rust",
-      "tags": ["rust", "mpv", "gpu"]
-    },
-    {
-      "name": "CyberSecurityWriteUPs",
-      "url": "https://github.com/ajmine03/CyberSecurityWriteUPs",
-      "description": "CTF walkthroughs, security notes, and TryHackMe / lab writeups.",
+      "name": "LINA",
+      "url": "https://github.com/ajmine03/LINA",
+      "description": "Local-first terminal AI security testing agent & Linux assistant powered by Ollama.",
       "language": "Python",
-      "tags": ["security", "ctf", "writeups"]
+      "tags": ["python", "ollama", "security"]
+    },
+    {
+      "name": "LEDGER-ZERO",
+      "url": "https://github.com/ajmine03/LEDGER-ZERO",
+      "description": "Agentic AI financial operating system for small businesses with deterministic TS engine.",
+      "language": "TypeScript",
+      "tags": ["typescript", "ai-agent", "fintech"]
+    },
+    {
+      "name": "esp32-motion-alert",
+      "url": "https://github.com/ajmine03/esp32-ultrasonic-motion-alert",
+      "description": "ESP32 + HC-SR04 wireless ultrasonic motion alert via Bluetooth A2DP & Wi-Fi UDP.",
+      "language": "C",
+      "tags": ["c", "esp32", "iot"]
     },
     {
       "name": "Nmap_AdvancedUI",
       "url": "https://github.com/ajmine03/Nmap_AdvancedUI",
-      "description": "Advanced UI wrapper for Nmap network scanning and reconnaissance.",
+      "description": "Modern interactive Terminal User Interface (TUI) wrapper for Nmap network scanning.",
       "language": "C",
       "tags": ["c", "nmap", "network"]
     }

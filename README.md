@@ -44,27 +44,27 @@
 </picture>
 
 <p>
-<a href="https://github.com/ajmine03/zenshot"><picture>
+<a href="https://github.com/ajmine03/LINA"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
-  <img alt="zenshot — Ultra-fast, featherlight screen capture utility with zero disk I/O and rich annotations." src="profile/cards/project-1-dark.svg" width="49%" />
+  <img alt="LINA — Local-first terminal AI security testing agent &amp; Linux assistant powered by Ollama." src="profile/cards/project-1-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ajmine03/TackleCast"><picture>
+<a href="https://github.com/ajmine03/LEDGER-ZERO"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="TackleCast — Lightweight, low-latency capture card viewer for Windows, GPU-accelerated via mpv." src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="LEDGER-ZERO — Agentic AI financial operating system for small businesses with deterministic TS engine." src="profile/cards/project-2-dark.svg" width="49%" />
 </picture></a>
 </p>
 <p>
-<a href="https://github.com/ajmine03/CyberSecurityWriteUPs"><picture>
+<a href="https://github.com/ajmine03/esp32-ultrasonic-motion-alert"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="CyberSecurityWriteUPs — CTF walkthroughs, security notes, and TryHackMe / lab writeups." src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="esp32-motion-alert — ESP32 + HC-SR04 wireless ultrasonic motion alert via Bluetooth A2DP &amp; Wi-Fi UDP." src="profile/cards/project-3-dark.svg" width="49%" />
 </picture></a>
 <a href="https://github.com/ajmine03/Nmap_AdvancedUI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
-  <img alt="Nmap_AdvancedUI — Advanced UI wrapper for Nmap network scanning and reconnaissance." src="profile/cards/project-4-dark.svg" width="49%" />
+  <img alt="Nmap_AdvancedUI — Modern interactive Terminal User Interface (TUI) wrapper for Nmap network scanning." src="profile/cards/project-4-dark.svg" width="49%" />
 </picture></a>
 </p>
 
