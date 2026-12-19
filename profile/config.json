@@ -21,11 +21,25 @@
       "tags": ["python", "ollama", "security"]
     },
     {
+      "name": "ChronicAI",
+      "url": "https://github.com/Naim-006/ChronicAi",
+      "description": "AI healthcare app with doctor & patient portals (Team HydraX, AI Builders Congress finalist).",
+      "language": "TypeScript",
+      "tags": ["typescript", "ai", "health"]
+    },
+    {
       "name": "CyberSecurityWriteUPs",
       "url": "https://github.com/ajmine03/CyberSecurityWriteUPs",
-      "description": "CTF, HTB CPTS & TryHackMe write-ups plus offensive-security cheatsheets, live docs site.",
+      "description": "CTF, HTB CPTS & TryHackMe write-ups plus offensive-security cheatsheets & live docs site.",
       "language": "Python",
       "tags": ["ctf", "tryhackme", "pentest"]
+    },
+    {
+      "name": "GetMediBD",
+      "url": "https://github.com/Naim-006/GetMediBD",
+      "description": "Multi-vendor online pharmacy app with customer, pharmacy, rider & admin portals, plus OCR.",
+      "language": "Java",
+      "tags": ["java", "ocr", "pharmacy"]
     },
     {
       "name": "LEDGER-ZERO",
@@ -35,11 +49,11 @@
       "tags": ["typescript", "ai-agent", "fintech"]
     },
     {
-      "name": "Nmap_AdvancedUI",
-      "url": "https://github.com/ajmine03/Nmap_AdvancedUI",
-      "description": "Modern interactive Terminal User Interface (TUI) wrapper for Nmap network scanning.",
-      "language": "C",
-      "tags": ["c", "nmap", "network"]
+      "name": "TackleCast",
+      "url": "https://github.com/SaltedByte/TackleCast",
+      "description": "Merged PR: Linux support (V4L2 + PipeWire/ALSA) for this open-source capture card viewer.",
+      "language": "Rust",
+      "tags": ["rust", "linux", "open-source"]
     }
   ],
   "links": [

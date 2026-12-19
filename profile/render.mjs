@@ -157,25 +157,35 @@ function seededNoise(x, y) {
   return n - Math.floor(n);
 }
 
+const MAX_PROJECTS = 6;
+
 function wrapText(text, maxChars, maxLines = 2) {
-  const words = String(text).split(/\s+/);
+  const words = String(text).trim().split(/\s+/).filter(Boolean);
   const lines = [];
-  let current = '';
-  for (const word of words) {
-    const next = current ? `${current} ${word}` : word;
-    if (next.length <= maxChars) {
-      current = next;
-    } else {
-      if (current) lines.push(current);
-      current = word;
-      if (lines.length === maxLines - 1) break;
+  let i = 0;
+  for (let lineIdx = 0; lineIdx < maxLines && i < words.length; lineIdx++) {
+    let current = '';
+    while (i < words.length) {
+      const next = current ? `${current} ${words[i]}` : words[i];
+      if (next.length <= maxChars) {
+        current = next;
+        i++;
+      } else {
+        break;
+      }
     }
-  }
-  if (current && lines.length < maxLines) {
+    if (!current && i < words.length) {
+      current = words[i].slice(0, maxChars);
+      i++;
+    }
+    if (lineIdx === maxLines - 1 && i < words.length) {
+      if (current.length >= maxChars) {
+        current = current.slice(0, Math.max(0, maxChars - 1)).trimEnd() + '…';
+      } else {
+        current = current.replace(/[.,;:\s]+$/, '') + '…';
+      }
+    }
     lines.push(current);
-  }
-  if (lines.length === maxLines && words.join(' ').length > lines.join(' ').length) {
-    lines[maxLines - 1] = lines[maxLines - 1].slice(0, Math.max(0, maxChars - 1)) + '…';
   }
   return lines;
 }
@@ -892,7 +902,7 @@ async function renderProjectCard(project, idx, themeName, fontBufs) {
   const t = THEMES[themeName];
   const width = 630;
   const height = 196;
-  const descLines = wrapText(project.description || '', 48, 2);
+  const descLines = wrapText(project.description || '', 52, 2);
   const tags = (project.tags || []).slice(0, 3);
   const delay = (idx * 0.12).toFixed(2);
 
@@ -1048,12 +1058,16 @@ function pictureTag(name, alt, widthAttr) {
 }
 
 function buildReadme(config) {
-  const projects = (config.projects || []).slice(0, 4);
+  const projects = (config.projects || []).slice(0, MAX_PROJECTS);
   const links = (config.links || []).slice(0, 4);
 
   const projectLinks = projects.map(
     (p, i) => `<a href="${p.url}">${pictureTag(`project-${i + 1}`, `${p.name} — ${p.description}`, '49%')}</a>`
   );
+  const projectRows = [];
+  for (let i = 0; i < projectLinks.length; i += 2) {
+    projectRows.push(`<p>\n${projectLinks.slice(i, i + 2).join('\n')}\n</p>`);
+  }
 
   const linkButtons = links.map(
     (l, i) => `<a href="${l.url}">${pictureTag(`link-${i + 1}`, `${l.label} profile link`, '23%')}</a>`
@@ -1076,12 +1090,7 @@ ${pictureTag('streak', 'Contribution streak calendar', '100%')}
 
 ${pictureTag('projects-heading', 'Featured projects', '100%')}
 
-<p>
-${projectLinks.slice(0, 2).join('\n')}
-</p>
-<p>
-${projectLinks.slice(2, 4).join('\n')}
-</p>
+${projectRows.join('\n')}
 
 <p>
 ${linkButtons.join('\n')}
@@ -1094,9 +1103,16 @@ ${pictureTag('footer', 'git push origin main — Everything up-to-date', '100%')
 }
 
 function buildPreviewHtml(config) {
-  const projects = (config.projects || []).slice(0, 4);
+  const projects = (config.projects || []).slice(0, MAX_PROJECTS);
   const links = (config.links || []).slice(0, 4);
-  const renderSection = (mode) => `
+  const renderSection = (mode) => {
+    const projectRows = [];
+    for (let i = 0; i < projects.length; i += 2) {
+      projectRows.push(`<div class="row-2">
+          ${projects.slice(i, i + 2).map((p, j) => `<a href="${p.url}" target="_blank" style="width:49%"><img src="cards/project-${i + j + 1}-${mode}.svg" style="width:100%" /></a>`).join('')}
+        </div>`);
+    }
+    return `
     <section class="pane ${mode}">
       <h2>${mode.toUpperCase()} MODE</h2>
       <div class="readme">
@@ -1109,12 +1125,7 @@ function buildPreviewHtml(config) {
         </div>
         <img src="cards/streak-${mode}.svg" style="width:100%" />
         <img src="cards/projects-heading-${mode}.svg" style="width:100%" />
-        <div class="row-2">
-          ${projects.slice(0, 2).map((p, i) => `<a href="${p.url}" target="_blank" style="width:49%"><img src="cards/project-${i + 1}-${mode}.svg" style="width:100%" /></a>`).join('')}
-        </div>
-        <div class="row-2">
-          ${projects.slice(2, 4).map((p, i) => `<a href="${p.url}" target="_blank" style="width:49%"><img src="cards/project-${i + 3}-${mode}.svg" style="width:100%" /></a>`).join('')}
-        </div>
+        ${projectRows.join('\n        ')}
         <div class="row-4">
           ${links.map((l, i) => `<a href="${l.url}" target="_blank" style="width:23.5%"><img src="cards/link-${i + 1}-${mode}.svg" style="width:100%" /></a>`).join('')}
         </div>
@@ -1122,6 +1133,7 @@ function buildPreviewHtml(config) {
       </div>
     </section>
   `;
+  };
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -1177,7 +1189,7 @@ async function main() {
     outputs.push([`streak-${themeName}.svg`, await renderStreak(data, themeName, fontBufs)]);
     outputs.push([`projects-heading-${themeName}.svg`, await renderProjectsHeading(themeName, fontBufs)]);
 
-    const projects = (config.projects || []).slice(0, 4);
+    const projects = (config.projects || []).slice(0, MAX_PROJECTS);
     for (let i = 0; i < projects.length; i++) {
       outputs.push([`project-${i + 1}-${themeName}.svg`, await renderProjectCard(projects[i], i, themeName, fontBufs)]);
     }
