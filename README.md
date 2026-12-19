@@ -49,17 +49,17 @@
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
   <img alt="LINA — Local-first terminal AI security testing agent &amp; Linux assistant powered by Ollama." src="profile/cards/project-1-dark.svg" width="49%" />
 </picture></a>
-<a href="https://github.com/ajmine03/LEDGER-ZERO"><picture>
+<a href="https://github.com/ajmine03/CyberSecurityWriteUPs"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
-  <img alt="LEDGER-ZERO — Agentic AI financial operating system for small businesses with deterministic TS engine." src="profile/cards/project-2-dark.svg" width="49%" />
+  <img alt="CyberSecurityWriteUPs — CTF, HTB CPTS &amp; TryHackMe write-ups plus offensive-security cheatsheets, live docs site." src="profile/cards/project-2-dark.svg" width="49%" />
 </picture></a>
 </p>
 <p>
-<a href="https://github.com/ajmine03/esp32-ultrasonic-motion-alert"><picture>
+<a href="https://github.com/ajmine03/LEDGER-ZERO"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-  <img alt="esp32-motion-alert — ESP32 + HC-SR04 wireless ultrasonic motion alert via Bluetooth A2DP &amp; Wi-Fi UDP." src="profile/cards/project-3-dark.svg" width="49%" />
+  <img alt="LEDGER-ZERO — Agentic AI financial operating system for small businesses with deterministic TS engine." src="profile/cards/project-3-dark.svg" width="49%" />
 </picture></a>
 <a href="https://github.com/ajmine03/Nmap_AdvancedUI"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />

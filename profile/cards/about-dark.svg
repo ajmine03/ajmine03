@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="322" viewBox="0 0 1280 322" role="img" aria-label="About — git log">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-label="About — git log">
   <title>About — git log</title>
   <style>
     
@@ -28,11 +28,11 @@
     .branch-line { animation: drawBranch 12s ease-in-out infinite; }
     .commit { animation: commitIn 12s ease-in-out infinite; }
     @keyframes drawBranch {
-      0% { stroke-dashoffset: 162; }
+      0% { stroke-dashoffset: 270; }
       12% { stroke-dashoffset: 0; }
       86% { stroke-dashoffset: 0; }
-      94% { stroke-dashoffset: 162; }
-      100% { stroke-dashoffset: 162; }
+      94% { stroke-dashoffset: 270; }
+      100% { stroke-dashoffset: 270; }
     }
     @keyframes commitIn {
       0% { opacity: 0; transform: translateX(-8px); }
@@ -45,13 +45,13 @@
   </style>
   
     
-    <rect x="0.5" y="0.5" width="1279" height="321" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1279" height="429" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
     <text x="24" y="31" font-size="18" font-weight="700" fill="#FBF3EC">about</text>
     <text x="1256" y="31" text-anchor="end" font-size="15" fill="#A98F8B">git log --graph</text>
     
     <line x1="24" y1="46" x2="1256" y2="46" stroke="#2E1A1C" stroke-width="1"/>
   
-    <line class="branch-line" x1="48" y1="78" x2="48" y2="240" stroke="#E1141A" stroke-width="2.5" stroke-dasharray="162" stroke-dashoffset="0"/>
+    <line class="branch-line" x1="48" y1="78" x2="48" y2="348" stroke="#E1141A" stroke-width="2.5" stroke-dasharray="270" stroke-dashoffset="0"/>
     
       <g class="commit" style="animation-delay:0.00s">
         <circle cx="48" cy="77" r="6" fill="#FF5A5E" stroke="#FF5A5E" stroke-width="2.5"/>
@@ -64,28 +64,46 @@
     
       <g class="commit" style="animation-delay:0.25s">
         <circle cx="48" cy="131" r="6" fill="#140A0B" stroke="#FF5A5E" stroke-width="2.5"/>
-        <text x="74" y="136" font-size="17" font-weight="700" fill="#FF5A5E">3b8fcac</text>
+        <text x="74" y="136" font-size="17" font-weight="700" fill="#FF5A5E">ca06b42</text>
         
-        <text x="172" y="136" font-size="18" fill="#FBF3EC">member @ Cyber Security Centre, DIU · TryHackMe CS 101 &amp; CTFs</text>
+        <text x="172" y="136" font-size="18" fill="#FBF3EC">merged PR @ SaltedByte/TackleCast: Linux support (V4L2 + PipeWire/ALSA)</text>
         <text x="1252" y="136" text-anchor="end" font-size="16" fill="#A98F8B">2026</text>
       </g>
     
     
       <g class="commit" style="animation-delay:0.50s">
         <circle cx="48" cy="185" r="6" fill="#140A0B" stroke="#FF5A5E" stroke-width="2.5"/>
-        <text x="74" y="190" font-size="17" font-weight="700" fill="#FF5A5E">fc8f7e0</text>
+        <text x="74" y="190" font-size="17" font-weight="700" fill="#FF5A5E">aec30c4</text>
         
-        <text x="172" y="190" font-size="18" fill="#FBF3EC">built LINA (local Linux AI) &amp; CP Automation VS Code extension</text>
+        <text x="172" y="190" font-size="18" fill="#FBF3EC">shipped UI &amp; OCR wiring for ChronicAI + GetMediBD (doctor/customer portals)</text>
         <text x="1252" y="190" text-anchor="end" font-size="16" fill="#A98F8B">2026</text>
       </g>
     
     
       <g class="commit" style="animation-delay:0.75s">
         <circle cx="48" cy="239" r="6" fill="#140A0B" stroke="#FF5A5E" stroke-width="2.5"/>
-        <text x="74" y="244" font-size="17" font-weight="700" fill="#FF5A5E">794b77d</text>
+        <text x="74" y="244" font-size="17" font-weight="700" fill="#FF5A5E">2a3ed68</text>
         
-        <text x="172" y="244" font-size="18" fill="#FBF3EC">init: BSc in CSE @ DIU (2025–2029) · Security, AI &amp; Systems</text>
-        <text x="1252" y="244" text-anchor="end" font-size="16" fill="#A98F8B">2025</text>
+        <text x="172" y="244" font-size="18" fill="#FBF3EC">member @ Cyber Security Centre, DIU · BCS CTF 2026 rank #87 · TryHackMe</text>
+        <text x="1252" y="244" text-anchor="end" font-size="16" fill="#A98F8B">2026</text>
+      </g>
+    
+    
+      <g class="commit" style="animation-delay:1.00s">
+        <circle cx="48" cy="293" r="6" fill="#140A0B" stroke="#FF5A5E" stroke-width="2.5"/>
+        <text x="74" y="298" font-size="17" font-weight="700" fill="#FF5A5E">fc8f7e0</text>
+        
+        <text x="172" y="298" font-size="18" fill="#FBF3EC">built LINA (local Linux AI) &amp; CP Automation VS Code extension</text>
+        <text x="1252" y="298" text-anchor="end" font-size="16" fill="#A98F8B">2026</text>
+      </g>
+    
+    
+      <g class="commit" style="animation-delay:1.25s">
+        <circle cx="48" cy="347" r="6" fill="#140A0B" stroke="#FF5A5E" stroke-width="2.5"/>
+        <text x="74" y="352" font-size="17" font-weight="700" fill="#FF5A5E">794b77d</text>
+        
+        <text x="172" y="352" font-size="18" fill="#FBF3EC">init: BSc in CSE @ DIU (2025–2029) · Security, AI &amp; Systems</text>
+        <text x="1252" y="352" text-anchor="end" font-size="16" fill="#A98F8B">2025</text>
       </g>
     
   
