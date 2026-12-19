@@ -63,7 +63,7 @@
         <rect class="blk" x="60" y="142" width="54" height="14" rx="3" fill="#E1141A" style="animation-delay:0.35s"/>
         <rect class="blk" x="60" y="124" width="54" height="14" rx="3" fill="#9A0B10" style="animation-delay:0.40s"/>
         <rect class="blk" x="60" y="106" width="54" height="14" rx="3" fill="#9A0B10" style="animation-delay:0.45s"/>
-        <text class="num" x="87" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#1E0B0C" style="animation-delay:0.50s">448</text>
+        <text class="num" x="87" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#1E0B0C" style="animation-delay:0.50s">456</text>
         <text x="87" y="316" text-anchor="middle" font-size="17" fill="#7A5E5A">Commits</text>
       </g>
     
@@ -103,7 +103,8 @@
         <rect class="blk" x="516" y="232" width="54" height="14" rx="3" fill="#F7C6BF" style="animation-delay:0.66s"/>
         <rect class="blk" x="516" y="214" width="54" height="14" rx="3" fill="#F08A80" style="animation-delay:0.71s"/>
         <rect class="blk" x="516" y="196" width="54" height="14" rx="3" fill="#F08A80" style="animation-delay:0.76s"/>
-        <text class="num" x="543" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#1E0B0C" style="animation-delay:0.81s">26</text>
+        <rect class="blk" x="516" y="178" width="54" height="14" rx="3" fill="#E1141A" style="animation-delay:0.81s"/>
+        <text class="num" x="543" y="168" text-anchor="middle" font-size="20" font-weight="700" fill="#1E0B0C" style="animation-delay:0.86s">29</text>
         <text x="543" y="316" text-anchor="middle" font-size="17" fill="#7A5E5A">Repos</text>
       </g>
     
