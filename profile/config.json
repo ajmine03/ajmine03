@@ -4,36 +4,14 @@
   "role": "CSE Student | Cybersecurity & AI Enthusiast | Problem Solver",
   "location": "Bogra District, Rajshahi, Bangladesh",
   "about": [
-    {
-      "message": "finalist @ AI Builders Congress 2026 (Team HydraX / ChronicAI)",
-      "date": "recent"
-    },
-    {
-      "message": "member @ Cyber Security Centre, DIU · TryHackMe CS 101 & CTFs",
-      "date": "2026"
-    },
-    {
-      "message": "built LINA (local Linux AI) & CP Automation VS Code extension",
-      "date": "2026"
-    },
-    {
-      "message": "init: BSc in CSE @ DIU (2025–2029) · Security, AI & Systems",
-      "date": "2025"
-    }
+    { "message": "finalist @ AI Builders Congress 2026 (Team HydraX / ChronicAI)", "date": "recent" },
+    { "message": "merged PR @ SaltedByte/TackleCast: Linux support (V4L2 + PipeWire/ALSA)", "date": "2026" },
+    { "message": "shipped UI & OCR wiring for ChronicAI + GetMediBD (doctor/customer portals)", "date": "2026" },
+    { "message": "member @ Cyber Security Centre, DIU · BCS CTF 2026 rank #87 · TryHackMe", "date": "2026" },
+    { "message": "built LINA (local Linux AI) & CP Automation VS Code extension", "date": "2026" },
+    { "message": "init: BSc in CSE @ DIU (2025–2029) · Security, AI & Systems", "date": "2025" }
   ],
-  "stack": [
-    "C",
-    "C++",
-    "Java",
-    "JavaScript",
-    "Python",
-    "Rust",
-    "TypeScript",
-    "Git",
-    "Linux",
-    "React",
-    "Arduino"
-  ],
+  "stack": ["C", "C++", "Java", "JavaScript", "Python", "Rust", "TypeScript", "Git", "Linux", "React", "Arduino"],
   "projects": [
     {
       "name": "LINA",
@@ -43,18 +21,18 @@
       "tags": ["python", "ollama", "security"]
     },
     {
+      "name": "CyberSecurityWriteUPs",
+      "url": "https://github.com/ajmine03/CyberSecurityWriteUPs",
+      "description": "CTF, HTB CPTS & TryHackMe write-ups plus offensive-security cheatsheets, live docs site.",
+      "language": "Python",
+      "tags": ["ctf", "tryhackme", "pentest"]
+    },
+    {
       "name": "LEDGER-ZERO",
       "url": "https://github.com/ajmine03/LEDGER-ZERO",
       "description": "Agentic AI financial operating system for small businesses with deterministic TS engine.",
       "language": "TypeScript",
       "tags": ["typescript", "ai-agent", "fintech"]
-    },
-    {
-      "name": "esp32-motion-alert",
-      "url": "https://github.com/ajmine03/esp32-ultrasonic-motion-alert",
-      "description": "ESP32 + HC-SR04 wireless ultrasonic motion alert via Bluetooth A2DP & Wi-Fi UDP.",
-      "language": "C",
-      "tags": ["c", "esp32", "iot"]
     },
     {
       "name": "Nmap_AdvancedUI",
@@ -65,25 +43,9 @@
     }
   ],
   "links": [
-    {
-      "label": "Portfolio",
-      "icon": "githubpages",
-      "url": "https://ajmine03.github.io/ajmine-portfolio/"
-    },
-    {
-      "label": "LinkedIn",
-      "icon": "linkedin",
-      "url": "https://www.linkedin.com/in/ajmin3/"
-    },
-    {
-      "label": "TryHackMe",
-      "icon": "tryhackme",
-      "url": "https://tryhackme.com/p/ajmin3"
-    },
-    {
-      "label": "LeetCode",
-      "icon": "leetcode",
-      "url": "https://leetcode.com/u/ajmine_/"
-    }
+    { "label": "Portfolio", "icon": "githubpages", "url": "https://ajmine03.github.io/ajmine-portfolio/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ajmin3/" },
+    { "label": "TryHackMe", "icon": "tryhackme", "url": "https://tryhackme.com/p/ajmin3" },
+    { "label": "LeetCode", "icon": "leetcode", "url": "https://leetcode.com/u/ajmine_/" }
   ]
 }
