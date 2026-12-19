@@ -162,14 +162,14 @@
       <g class="leg" style="animation-delay:0.12s">
         <rect x="310" y="126" width="14" height="14" rx="3" fill="#E1141A"/>
         <text x="334" y="138" font-size="20" font-weight="700" fill="#FBF3EC">Lua</text>
-        <text x="598" y="138" text-anchor="end" font-size="18" fill="#A98F8B">24.8%</text>
+        <text x="598" y="138" text-anchor="end" font-size="18" fill="#A98F8B">24.7%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.24s">
         <rect x="310" y="168" width="14" height="14" rx="3" fill="#9A1218"/>
         <text x="334" y="180" font-size="20" font-weight="700" fill="#FBF3EC">C++</text>
-        <text x="598" y="180" text-anchor="end" font-size="18" fill="#A98F8B">19.3%</text>
+        <text x="598" y="180" text-anchor="end" font-size="18" fill="#A98F8B">19.2%</text>
       </g>
     
     
@@ -183,7 +183,7 @@
       <g class="leg" style="animation-delay:0.48s">
         <rect x="310" y="252" width="14" height="14" rx="3" fill="#5A0D12"/>
         <text x="334" y="264" font-size="20" font-weight="700" fill="#FBF3EC">Shell</text>
-        <text x="598" y="264" text-anchor="end" font-size="18" fill="#A98F8B">5.2%</text>
+        <text x="598" y="264" text-anchor="end" font-size="18" fill="#A98F8B">5.1%</text>
       </g>
     
   
