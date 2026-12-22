@@ -417,20 +417,21 @@
     <rect class="cal-sq" x="793" y="157" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.765s"/>
     <rect class="cal-sq" x="793" y="172" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.765s"/>
     <rect class="cal-sq" x="808" y="82" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:0.780s"/>
-    <rect class="cal-sq" x="808" y="97" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:0.780s"/>
+    <rect class="cal-sq" x="808" y="97" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:0.780s"/>
+    <rect class="cal-sq" x="808" y="112" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.780s"/>
     <line x1="836" y1="64" x2="836" y2="250" stroke="#EAD3CC" stroke-width="1"/>
     
       <g transform="translate(855, 84)">
         <text x="0" y="0" font-size="16" fill="#7A5E5A">Total Contributions</text>
-        <text x="0" y="27" font-size="26" font-weight="700" fill="#1E0B0C">509</text>
+        <text x="0" y="27" font-size="26" font-weight="700" fill="#1E0B0C">525</text>
         <text x="175" y="25" font-size="15" fill="#7A5E5A">past 12 months</text>
       </g>
     
     
       <g transform="translate(855, 142)">
         <text x="0" y="0" font-size="16" fill="#7A5E5A">Current Streak</text>
-        <text x="0" y="27" font-size="26" font-weight="700" fill="#1E0B0C">0 days</text>
-        <text x="175" y="25" font-size="15" fill="#7A5E5A">no active streak</text>
+        <text x="0" y="27" font-size="26" font-weight="700" fill="#1E0B0C">2 days</text>
+        <text x="175" y="25" font-size="15" fill="#7A5E5A">2026-12-21 -&gt; 2026-12-22</text>
       </g>
     
     
