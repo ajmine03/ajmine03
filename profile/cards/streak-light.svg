@@ -419,6 +419,7 @@
     <rect class="cal-sq" x="808" y="82" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:0.780s"/>
     <rect class="cal-sq" x="808" y="97" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:0.780s"/>
     <rect class="cal-sq" x="808" y="112" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.780s"/>
+    <rect class="cal-sq" x="808" y="127" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:0.780s"/>
     <line x1="836" y1="64" x2="836" y2="250" stroke="#EAD3CC" stroke-width="1"/>
     
       <g transform="translate(855, 84)">
