@@ -63,7 +63,7 @@
         <rect class="blk" x="60" y="142" width="54" height="14" rx="3" fill="#E1141A" style="animation-delay:0.35s"/>
         <rect class="blk" x="60" y="124" width="54" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.40s"/>
         <rect class="blk" x="60" y="106" width="54" height="14" rx="3" fill="#FF5A5E" style="animation-delay:0.45s"/>
-        <text class="num" x="87" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.50s">461</text>
+        <text class="num" x="87" y="96" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.50s">547</text>
         <text x="87" y="316" text-anchor="middle" font-size="17" fill="#A98F8B">Commits</text>
       </g>
     
@@ -91,8 +91,7 @@
         <rect class="blk" x="402" y="250" width="54" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.47s"/>
         <rect class="blk" x="402" y="232" width="54" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.52s"/>
         <rect class="blk" x="402" y="214" width="54" height="14" rx="3" fill="#9A1218" style="animation-delay:0.57s"/>
-        <rect class="blk" x="402" y="196" width="54" height="14" rx="3" fill="#9A1218" style="animation-delay:0.62s"/>
-        <text class="num" x="429" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.67s">16</text>
+        <text class="num" x="429" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.62s">16</text>
         <text x="429" y="316" text-anchor="middle" font-size="17" fill="#A98F8B">Stars</text>
       </g>
     
@@ -103,8 +102,7 @@
         <rect class="blk" x="516" y="232" width="54" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.66s"/>
         <rect class="blk" x="516" y="214" width="54" height="14" rx="3" fill="#9A1218" style="animation-delay:0.71s"/>
         <rect class="blk" x="516" y="196" width="54" height="14" rx="3" fill="#9A1218" style="animation-delay:0.76s"/>
-        <rect class="blk" x="516" y="178" width="54" height="14" rx="3" fill="#E1141A" style="animation-delay:0.81s"/>
-        <text class="num" x="543" y="168" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.86s">31</text>
+        <text class="num" x="543" y="186" text-anchor="middle" font-size="20" font-weight="700" fill="#FBF3EC" style="animation-delay:0.81s">31</text>
         <text x="543" y="316" text-anchor="middle" font-size="17" fill="#A98F8B">Repos</text>
       </g>
     
