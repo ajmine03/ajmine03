@@ -111,7 +111,7 @@
     <rect class="sq" x="204" y="194" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.855s"/>
     <rect class="sq" x="228" y="194" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.870s"/>
     <rect class="sq" x="252" y="194" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.885s"/>
-    <rect class="sq" x="36" y="218" width="20" height="20" rx="3" fill="#E1141A" style="animation-delay:0.900s"/>
+    <rect class="sq" x="36" y="218" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:0.900s"/>
     <rect class="sq" x="60" y="218" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:0.915s"/>
     <rect class="sq" x="84" y="218" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:0.930s"/>
     <rect class="sq" x="108" y="218" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:0.945s"/>
@@ -130,7 +130,7 @@
     <rect class="sq" x="180" y="242" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:1.140s"/>
     <rect class="sq" x="204" y="242" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:1.155s"/>
     <rect class="sq" x="228" y="242" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:1.170s"/>
-    <rect class="sq" x="252" y="242" width="20" height="20" rx="3" fill="#9A1218" style="animation-delay:1.185s"/>
+    <rect class="sq" x="252" y="242" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.185s"/>
     <rect class="sq" x="36" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.200s"/>
     <rect class="sq" x="60" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.215s"/>
     <rect class="sq" x="84" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.230s"/>
@@ -141,7 +141,7 @@
     <rect class="sq" x="204" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.305s"/>
     <rect class="sq" x="228" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.320s"/>
     <rect class="sq" x="252" y="266" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.335s"/>
-    <rect class="sq" x="36" y="290" width="20" height="20" rx="3" fill="#5A0D12" style="animation-delay:1.350s"/>
+    <rect class="sq" x="36" y="290" width="20" height="20" rx="3" fill="#24100F" style="animation-delay:1.350s"/>
     <rect class="sq" x="60" y="290" width="20" height="20" rx="3" fill="#24100F" style="animation-delay:1.365s"/>
     <rect class="sq" x="84" y="290" width="20" height="20" rx="3" fill="#24100F" style="animation-delay:1.380s"/>
     <rect class="sq" x="108" y="290" width="20" height="20" rx="3" fill="#24100F" style="animation-delay:1.395s"/>
@@ -155,21 +155,21 @@
       <g class="leg" style="animation-delay:0.00s">
         <rect x="310" y="84" width="14" height="14" rx="3" fill="#FF5A5E"/>
         <text x="334" y="96" font-size="20" font-weight="700" fill="#FBF3EC">C</text>
-        <text x="598" y="96" text-anchor="end" font-size="18" fill="#A98F8B">35.9%</text>
+        <text x="598" y="96" text-anchor="end" font-size="18" fill="#A98F8B">35.7%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.12s">
         <rect x="310" y="126" width="14" height="14" rx="3" fill="#E1141A"/>
         <text x="334" y="138" font-size="20" font-weight="700" fill="#FBF3EC">Lua</text>
-        <text x="598" y="138" text-anchor="end" font-size="18" fill="#A98F8B">24.5%</text>
+        <text x="598" y="138" text-anchor="end" font-size="18" fill="#A98F8B">24.3%</text>
       </g>
     
     
       <g class="leg" style="animation-delay:0.24s">
         <rect x="310" y="168" width="14" height="14" rx="3" fill="#9A1218"/>
         <text x="334" y="180" font-size="20" font-weight="700" fill="#FBF3EC">C++</text>
-        <text x="598" y="180" text-anchor="end" font-size="18" fill="#A98F8B">19.1%</text>
+        <text x="598" y="180" text-anchor="end" font-size="18" fill="#A98F8B">18.9%</text>
       </g>
     
     
